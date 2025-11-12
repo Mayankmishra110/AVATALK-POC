@@ -1,0 +1,35 @@
+# dependencies
+/node_modules/
+
+# logs
+*.log
+yarn-debug.log*
+npm-debug.log*
+
+# react native
+android/app/build/
+ios/Pods/
+*.xcworkspace
+
+# xcode
+xcuserdata/
+DerivedData/
+
+# buck
+.buckconfig.local
+.buckd/
+
+# metro
+.metro-cache/
+
+# typescript
+*.tsbuildinfo
+
+# env
+.env
+.env.*
+
+# misc
+.DS_Store
+coverage/
+
